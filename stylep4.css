@@ -1,0 +1,16 @@
+.p4-body { background: #fff; color: #333; }
+.p4-brand { text-align: center; font-weight: bold; color: #0b2545; padding: 15px 0; font-size: 13px; }
+.p4-top { background: #f0f4f8; padding-bottom: 30px; }
+.p4-banner { max-width: 800px; margin: 0 auto; display: flex; align-items: center; gap: 30px; padding: 20px; }
+.p4-banner img { width: 130px; height: 130px; object-fit: cover; border-radius: 4px; }
+.p4-banner span { color: #0077b6; font-size: 13px; font-weight: 600; }
+.p4-banner h1 { font-size: 28px; color: #0b2545; margin-top: 5px; }
+.p4-main { max-width: 800px; margin: 40px auto; display: flex; gap: 40px; padding: 0 20px; }
+.p4-left { flex: 1.2; }
+.p4-left h2 { color: #0b2545; margin-bottom: 15px; }
+.p4-left p, .p4-left li { font-size: 14px; color: #555; line-height: 1.6; margin-bottom: 15px; }
+.p4-right { flex: 0.8; }
+.p4-form-box { background: #052c5c; color: white; padding: 25px; border-radius: 8px; }
+.p4-form-box h3 { text-align: center; font-size: 18px; margin-bottom: 20px; }
+.p4-form-box input { width: 100%; padding: 10px; margin-bottom: 12px; border: none; border-radius: 4px; }
+.p4-form-box button { width: 100%; background: #00cc96; color: white; border: none; padding: 12px; font-weight: bold; border-radius: 20px; cursor: pointer; }
